@@ -1,4 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>tuqulore/.github:renovate"]
+  "extends": ["github>tuqulore/.github:renovate", "customManagers:dockerfileVersions"]
 }
