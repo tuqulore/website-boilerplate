@@ -79,7 +79,7 @@ importers:
         version: 8.5.26
       preact:
         specifier: ^10.26.4
-        version: 10.29.8(preact-render-to-string@6.7.0)
+        version: 10.29.8(preact-render-to-string@6.8.4)
       shx:
         specifier: ^0.4.0
         version: 0.4.0
@@ -113,7 +113,7 @@ importers:
         version: 1.88.0
       preact:
         specifier: ^10.26.4
-        version: 10.29.8(preact-render-to-string@6.7.0)
+        version: 10.29.8(preact-render-to-string@6.8.4)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -162,10 +162,10 @@ importers:
         version: 1.88.0
       preact:
         specifier: ^10.26.4
-        version: 10.29.8(preact-render-to-string@6.7.0)
+        version: 10.29.8(preact-render-to-string@6.8.4)
       preact-render-to-string:
-        specifier: ^6.5.13
-        version: 6.7.0(preact@10.29.8)
+        specifier: ^6.8.2
+        version: 6.8.4(preact@10.29.8)
 
   packages/eleventy-plugin-postcss:
     dependencies:
@@ -205,10 +205,10 @@ importers:
         version: 0.147.0
       preact:
         specifier: '>=10.0.0'
-        version: 10.29.8(preact-render-to-string@6.7.0)
+        version: 10.29.8(preact-render-to-string@6.8.4)
       preact-render-to-string:
-        specifier: ^6.5.13
-        version: 6.7.0(preact@10.29.8)
+        specifier: ^6.8.2
+        version: 6.8.4(preact@10.29.8)
       satteri:
         specifier: ^0.10.0
         version: 0.10.5
@@ -246,10 +246,10 @@ importers:
         version: 1.88.0
       preact:
         specifier: ^10.26.4
-        version: 10.29.8(preact-render-to-string@6.7.0)
+        version: 10.29.8(preact-render-to-string@6.8.4)
       preact-render-to-string:
-        specifier: ^6.5.13
-        version: 6.7.0(preact@10.29.8)
+        specifier: ^6.8.2
+        version: 6.8.4(preact@10.29.8)
 
   packages/eleventy-preset:
     dependencies:
@@ -285,7 +285,7 @@ importers:
         version: 8.5.26
       preact:
         specifier: '>=10.0.0'
-        version: 10.29.8(preact-render-to-string@6.7.0)
+        version: 10.29.8(preact-render-to-string@6.8.4)
     devDependencies:
       '@tuqulore-inc/oxlint-config':
         specifier: workspace:*
@@ -3022,8 +3022,8 @@ packages:
     resolution: {integrity: sha512-7Hc+IvlQ7hlaIfQFZnxlRl0jnpWq2qwibORBhQYIb0QbNtuicc5ZxvKkVT71HJ4Py1wSZ/3VR1r8LfkCtoCzhw==}
     engines: {node: '>=12.0.0'}
 
-  preact-render-to-string@6.7.0:
-    resolution: {integrity: sha512-Z4WR8fmLMRpdYqJ9i7vrlXSsSrxVJydwrkEXHapexfARbWfGb7vGcnvNQnIzN0cXciMVOlz/XLoiMCi9gUsy9Q==}
+  preact-render-to-string@6.8.4:
+    resolution: {integrity: sha512-OsrJuD6MuGhgmrwdqjPU4iJaCLcgLLz9XUBVZmrjzqTgdLZ1dzlCOue+i2L4Tv9gSSw9rhTff5Zgu5lTfP4iZA==}
     peerDependencies:
       preact: '>=10 || >= 11.0.0-0'
 
@@ -4470,7 +4470,7 @@ snapshots:
   '@preact/signals@2.11.3(preact@10.29.8)':
     dependencies:
       '@preact/signals-core': 1.14.4
-      preact: 10.29.8(preact-render-to-string@6.7.0)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
 
   '@rgrove/parse-xml@4.2.3': {}
 
@@ -5887,13 +5887,13 @@ snapshots:
       posthtml-parser: 0.11.0
       posthtml-render: 3.0.0
 
-  preact-render-to-string@6.7.0(preact@10.29.8):
+  preact-render-to-string@6.8.4(preact@10.29.8):
     dependencies:
-      preact: 10.29.8(preact-render-to-string@6.7.0)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
 
-  preact@10.29.8(preact-render-to-string@6.7.0):
+  preact@10.29.8(preact-render-to-string@6.8.4):
     optionalDependencies:
-      preact-render-to-string: 6.7.0(preact@10.29.8)
+      preact-render-to-string: 6.8.4(preact@10.29.8)
 
   proc-log@6.1.0: {}
 
