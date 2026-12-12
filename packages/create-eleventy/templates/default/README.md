@@ -117,9 +117,9 @@ Drop a file with the `.client.{js,jsx,ts,tsx}` sub-extension anywhere under `src
 Pass a component marked with `clientComponent()` to `<Island>`, and the same props flow into both the SSR-side render and the client-side hydration.
 
 ```jsx
+import { useSignal } from "@preact/signals";
 // src/counter.client.jsx
 import { clientComponent } from "@tuqulore-inc/eleventy-preset/island";
-import { useSignal } from "@preact/signals";
 
 /** @param {{ initial?: number }} props */
 function Counter(props) {
