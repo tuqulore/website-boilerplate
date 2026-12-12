@@ -164,7 +164,7 @@ importers:
         specifier: ^10.26.4
         version: 10.29.8(preact-render-to-string@6.8.4)
       preact-render-to-string:
-        specifier: ^6.8.2
+        specifier: ^6.8.4
         version: 6.8.4(preact@10.29.8)
 
   packages/eleventy-plugin-postcss:
@@ -207,7 +207,7 @@ importers:
         specifier: '>=10.0.0'
         version: 10.29.8(preact-render-to-string@6.8.4)
       preact-render-to-string:
-        specifier: ^6.8.2
+        specifier: ^6.8.4
         version: 6.8.4(preact@10.29.8)
       satteri:
         specifier: ^0.10.0
@@ -248,7 +248,7 @@ importers:
         specifier: ^10.26.4
         version: 10.29.8(preact-render-to-string@6.8.4)
       preact-render-to-string:
-        specifier: ^6.8.2
+        specifier: ^6.8.4
         version: 6.8.4(preact@10.29.8)
 
   packages/eleventy-preset:
@@ -2316,6 +2316,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}

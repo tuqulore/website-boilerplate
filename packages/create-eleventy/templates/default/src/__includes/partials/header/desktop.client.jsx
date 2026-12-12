@@ -3,7 +3,7 @@ import { clientComponent } from "@tuqulore-inc/eleventy-preset/island";
 import { useId, useRef } from "preact/hooks";
 import { twMerge } from "tailwind-merge";
 
-/** @import { ComponentChildren, RefObject } from "preact" */
+/** @import { ComponentChildren } from "preact" */
 /** @import { EleventyData } from "@tuqulore-inc/eleventy-preset/eleventy" */
 
 /** @param {{ item: { name: string }; children: ComponentChildren }} props */
@@ -16,10 +16,8 @@ function MenuList(props) {
   const handleTransitionEnd = () => {
     if (!open.value) visible.value = false;
   };
-  /** @type {RefObject<HTMLDivElement>} */
-  const ref = useRef(null);
-  /** @type {RefObject<HTMLButtonElement>} */
-  const buttonRef = useRef(null);
+  const ref = useRef(/** @type {HTMLDivElement | null} */ (null));
+  const buttonRef = useRef(/** @type {HTMLButtonElement | null} */ (null));
   const baseId = useId();
   useSignalEffect(() => {
     if (!open.value) return undefined;

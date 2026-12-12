@@ -3,7 +3,6 @@ import { clientComponent } from "@tuqulore-inc/eleventy-preset/island";
 import { useId, useRef } from "preact/hooks";
 import { twMerge } from "tailwind-merge";
 
-/** @import { RefObject } from "preact" */
 /** @import { EleventyData } from "@tuqulore-inc/eleventy-preset/eleventy" */
 
 /** @param {{ name: string; items: readonly { name: string; path: string }[] }} props */
@@ -30,10 +29,8 @@ function NavGroup(props) {
 /** @param {{ nav: EleventyData["nav"]; class?: string }} props */
 function Mobile(props) {
   const open = useSignal(false);
-  /** @type {RefObject<HTMLButtonElement>} */
-  const openButtonRef = useRef(null);
-  /** @type {RefObject<HTMLButtonElement>} */
-  const closeButtonRef = useRef(null);
+  const openButtonRef = useRef(/** @type {HTMLButtonElement | null} */ (null));
+  const closeButtonRef = useRef(/** @type {HTMLButtonElement | null} */ (null));
   useSignalEffect(() => {
     if (!open.value) return undefined;
     closeButtonRef.current?.focus();
