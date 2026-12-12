@@ -64,6 +64,8 @@ jobs:
             jq --arg version "^$VERSION" '.devDependencies["@tuqulore-inc/eleventy-preset"] = $version | .devDependencies["@tuqulore-inc/eleventy-collections"] = $version' \
               packages/create-eleventy/templates/default/package.json > tmp.json
             mv tmp.json packages/create-eleventy/templates/default/package.json
+            # bump 後のファイルをフォーマット済みにして、dispatch された CI で format の自動コミットが出ないようにする
+            pnpm format
           pr-labels: release
           github-token: ${{ github.token }}
 
