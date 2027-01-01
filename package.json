@@ -29,11 +29,11 @@
     "@lerna-lite/publish": "^5.0.0",
     "@lerna-lite/version": "^5.0.0",
     "@tuqulore-inc/oxlint-config": "workspace:*",
-    "oxfmt": "^0.81.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.88.0"
   },
   "engines": {
     "node": "26"
   },
-  "packageManager": "pnpm@12.27.0"
+  "packageManager": "pnpm@12.31.0"
 }
